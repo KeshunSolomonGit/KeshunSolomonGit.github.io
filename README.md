@@ -1,5 +1,11 @@
-## Hi there 👋
+## KeShun Solomon
 
+KeShun Solomon's Data Analytics Portfolio
+
+My name is KeShun Solomon, welcome to my portfolio! The projects that you see are projects that I am currently working on.
+Learning how to turn raw data into valuable insights is what I stride to prefect each day within the projects.
+I do not have professional experience, but after viewing my projects you would consider me as a potential candidate. 
+Thank you and enjoy!
 <!--
 **KeshunSolomonGit/KeshunSolomonGit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
