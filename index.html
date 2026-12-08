@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KeShun Solomon | Data Analytics Portfolio</title>
+<meta name="description" content="KeShun Solomon's data analytics portfolio showcasing projects in Excel, SQL, Power BI, Python, Tableau, and Google Sheets.">
+
+<style>
+:root {
+  --navy: #142b49;
+  --blue: #2563eb;
+  --light: #f5f7fb;
+  --text: #263449;
+  --muted: #64748b;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--light);
+  line-height: 1.7;
+}
+
+nav {
+  background: var(--white);
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px #0000000c;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 100px 8%;
+}
+
+.hero span {
+  color: #93c5fd;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  margin: 15px 0;
+  line-height: 1.15;
+}
+
+.hero h2 {
+  font-weight: 400;
+  color: #cbdcf1;
+  font-size: 23px;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #dbe5f1;
+}
+
+.btn {
+  display: inline-block;
+  margin: 15px 10px 0 0;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  background: var(--blue);
+  color: white;
+  font-weight: bold;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid white;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+.section-title {
+  font-size: 30px;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.section-intro {
+  color: var(--muted);
+  max-width: 650px;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.skill {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px #0000000c;
+}
+
+.project-image {
+  height: 145px;
+  background: #dce7f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--navy);
+  font-size: 42px;
+}
+
+.project-content {
+  padding: 23px;
+}
+
+.project-content h3 {
+  color: var(--navy);
+}
+
+.project-content p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project-link {
+  color: var(--blue);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 { color: white; }
+
+.contact p { color: #dbe5f1; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0d1e33;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+@media(max-width: 650px) {
+  nav {
+    padding: 15px 5%;
+    flex-wrap: wrap;
+  }
+  nav a { margin-left: 10px; font-size: 12px; }
+  .hero { padding: 75px 6%; }
+  section { padding: 50px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">KS.</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <span>ASPIRING DATA ANALYST</span>
+  <h1>Hi, I'm KeShun Solomon.</h1>
+  <h2>Turning Data Into Meaningful Insights.</h2>
+  <p>
+    I am an aspiring data analyst passionate about exploring
+    data, identifying trends, and transforming information
+    into meaningful insights that support better decisions.
+  </p>
+  <a href="#projects" class="btn">Explore My Projects</a>
+  <a href="#contact" class="btn btn-outline">Let's Connect</a>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-intro">
+    My name is KeShun Solomon, and I am building my career
+    in data analytics. I enjoy working with data, solving
+    problems, and discovering patterns that help explain
+    what is happening within a business or organization.
+  </p>
+  <p class="section-intro">
+    I am continuously developing my technical skills through
+    hands-on projects involving data cleaning, analysis,
+    visualization, and reporting. My goal is to use data
+    to communicate clear and actionable insights.
+  </p>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <p class="section-intro">
+    Tools and technologies I am learning and developing
+    through practical projects.
+  </p>
+
+  <div class="skills">
+    <div class="skill">Microsoft Excel</div>
+    <div class="skill">SQL</div>
+    <div class="skill">Power BI</div>
+    <div class="skill">Python</div>
+    <div class="skill">Tableau</div>
+    <div class="skill">Google Sheets</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Featured Projects</h2>
+  <p class="section-intro">
+    A collection of hands-on projects demonstrating
+    my growing data analytics skills.
+  </p>
+
+  <div class="projects">
+
+    <div class="project-card">
+      <div class="project-image">📊</div>
+      <div class="project-content">
+        <h3>Project One</h3>
+        <p>Replace this with your project description,
+        the business question, tools used, and key findings.</p>
+        <p><strong>Tools:</strong> Excel / Power BI</p>
+        <a href="#" class="project-link">View Project →</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image">📈</div>
+      <div class="project-content">
+        <h3>Project Two</h3>
+        <p>Describe the dataset you analyzed, the process
+        you followed, and the insights you discovered.</p>
+        <p><strong>Tools:</strong> SQL</p>
+        <a href="#" class="project-link">View Project →</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image">💻</div>
+      <div class="project-content">
+        <h3>Project Three</h3>
+        <p>Explain what you investigated and how your
+        analysis helped answer an important question.</p>
+        <p><strong>Tools:</strong> Python / Tableau</p>
+        <a href="#" class="project-link">View Project →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let's Connect!</h2>
+  <p>
+    I'm always interested in connecting with professionals,
+    learning from others, and exploring opportunities
+    in data analytics.
+  </p>
+  <a class="btn" href="https://www.linkedin.com/in/keshunsolomon/"
+     target="_blank" rel="noopener noreferrer">
+    Connect on LinkedIn
+  </a>
+  <a class="btn btn-outline"
+     href="https://github.com/"
+     target="_blank" rel="noopener noreferrer">
+    GitHub
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 KeShun Solomon | Data Analytics Portfolio</p>
+</footer>
+
+</body>
+</html>
