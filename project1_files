@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Files | KeShun Solomon</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+            margin: 0;
+        }
+
+        header {
+            background: #14243a;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .file-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 18px;
+            margin: 15px 0;
+            background: #f4f6f9;
+            border-radius: 8px;
+        }
+
+        .download-button {
+            background: #14243a;
+            color: white;
+            padding: 10px 16px;
+            text-decoration: none;
+            border-radius: 5px;
+            white-space: nowrap;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 25px;
+            color: #1769aa;
+            text-decoration: none;
+        }
+
+        @media (max-width: 550px) {
+            .file-item {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Project Files</h1>
+    <p>KeShun Solomon | Data Analytics Portfolio</p>
+</header>
+
+<main>
+
+    <h2>Project 1 - Download Center</h2>
+
+    <p>
+        Explore and download the files used to complete this
+        data analytics project.
+    </p>
+
+    <div class="file-item">
+        <div>
+            <strong>Excel Analysis</strong>
+            <p>Excel workbook containing the project analysis.</p>
+        </div>
+        <a class="download-button"
+           href="projects/project1/analysis.xlsx"
+           download>Download</a>
+    </div>
+
+    <div class="file-item">
+        <div>
+            <strong>Project Dashboard</strong>
+            <p>View the project dashboard screenshot.</p>
+        </div>
+        <a class="download-button"
+           href="projects/project1/dashboard.png"
+           target="_blank">View File</a>
+    </div>
+
+    <div class="file-item">
+        <div>
+            <strong>Project Report</strong>
+            <p>Download the final project report.</p>
+        </div>
+        <a class="download-button"
+           href="projects/project1/report.pdf"
+           download>Download</a>
+    </div>
+
+    <a href="project1.html" class="back-button">
+        ← Back to Project Overview
+    </a>
+
+</main>
+
+</body>
+</html>
